@@ -1,0 +1,28 @@
+{
+  "users": [],
+  "groups": [],
+  "antilink": {},
+  "antibadword": {
+    "120363425417809432@g.us": {
+      "enabled": true,
+      "action": "delete"
+    }
+  },
+  "warnings": {},
+  "sudo": [
+    "923177104809@s.whatsapp.net",
+    "163947743330505@lid"
+  ],
+  "welcome": {
+    "120363425417809432@g.us": {
+      "enabled": true,
+      "message": "Welcome {user} to {group}! 🎉",
+      "channelId": "120363425489279550@newsletter"
+    }
+  },
+  "goodbye": {},
+  "chatbot": {
+    "120363425417809432@g.us": true
+  },
+  "autoReaction": true
+}
